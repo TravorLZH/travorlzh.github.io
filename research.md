@@ -20,7 +20,7 @@ details > summary::-webkit-details-marker {
 _Click on title for abstract_
 
 1. <details markdown="1">
-   <summary markdown="span">Pair correlation of $L$-zeros and Hooley's conjecture. Available upon request.</summary>
+   <summary markdown="span">Pair correlation of $L$-zeros and Hooley's conjecture. [PDF](files/rmt-hooley.pdf)</summary>
 
    **Abstract.** In this article, we study the form factor for zeros of Dirichlet $L$-functions, pairing zeros within each primitive character and then averaging over primitive characters modulo a prime conductor. Unconditionally, we show for $\vert\alpha\vert<1$ that the form factor agrees with the random matrix prediction from the Circular Unitary Ensemble (CUE). Under GRH and the Hardy--Littlewood twin primes conjecture, we extend this agreement to $\vert\alpha\vert<2$. For $\vert\alpha\vert\ge1$, we prove that the CUE prediction is equivalent to Hooley's conjecture for the variance of primes in arithmetic progressions with prime moduli. We also explore applications of these form-factor results to the simplicity of zeros.
 
