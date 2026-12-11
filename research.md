@@ -20,7 +20,7 @@ details > summary::-webkit-details-marker {
 _Click on title for abstract_
 
 1. <details markdown="1">
-   <summary markdown="span">The Goldbach problem and random matrix theory. (2026). [PDF](/files/rmt-goldbach.pdf).</summary>
+   <summary markdown="span">The Goldbach problem and random matrix theory. (2026). [Hexagon](https://hexagonmath.org/2612.01049v1).</summary>
 
    **Abstract.** Assuming GRH, we establish a connection between the Goldbach conjecture and the statistics of zeros of Dirichlet $L$-functions. Specifically, we study the form factor for zeros of Dirichlet $L$-functions averaged over odd characters modulo a single modulus. We prove that the leading term of the form factor agrees with the prediction from the CUE random matrix model for $\vert\alpha\vert\le 1$ and conjecture a finer asymptotic expansion for the form factor in the range $1\le\vert\alpha\vert<2$ beyond the leading term predicted by the CUE. We show that this conjecture implies the Hardy--Littlewood version of the Goldbach conjecture and that it can be recovered assuming the Hardy--Littlewood versions of the twin primes conjecture and the Goldbach conjecture. Our method also extends a known correspondence between Hooley's conjecture and the form factor to composite moduli.
 
